@@ -1,0 +1,52 @@
+/* Hoja de estilos propia: colores, tipografía y distribución */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #202936; background: #fafaf9; line-height: 1.65; }
+a { color: #285a9e; text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid #285a9e; outline-offset: 4px; }
+.contenedor { max-width: 1080px; width: 90%; margin: auto; }
+header { background: #fff; border-bottom: 1px solid #e2e5e9; }
+.navegacion { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; gap: 20px; }
+.marca { font-size: 26px; font-weight: bold; color: #202936; }
+.marca span, h1 span, .retrato span { color: #3469af; }
+nav ul { display: flex; flex-wrap: wrap; gap: 22px; list-style: none; padding: 0; margin: 0; }
+nav a { color: #394656; font-size: 15px; }
+section { padding: 52px 0; border-bottom: 1px solid #e2e5e9; }
+.portada { display: grid; grid-template-columns: 1.6fr 1fr; align-items: center; gap: 45px; padding: 75px 0; }
+.etiqueta { color: #285a9e; letter-spacing: 2px; font-size: 12px; font-weight: bold; margin: 0 0 12px; }
+h1 { font-size: clamp(36px, 5vw, 62px); line-height: 1.1; letter-spacing: -2px; margin: 0 0 20px; }
+h2 { font-size: 32px; letter-spacing: -1px; line-height: 1.2; margin: 0 0 16px; }
+h3 { font-size: 19px; margin: 0 0 10px; }
+p { color: #536071; margin: 0 0 16px; }
+.subtitulo { font-size: 22px; color: #28394d; }
+.boton { display: inline-block; background: #285a9e; color: white; border-radius: 7px; padding: 12px 18px; font-weight: bold; margin: 8px 8px 8px 0; }
+.boton:hover { background: #20477d; text-decoration: none; }
+.enlace { font-weight: bold; font-size: 14px; }
+.retrato { background: #e8eef6; border: 1px solid #d8e2ef; border-radius: 18px; min-height: 275px; display: flex; flex-wrap: wrap; align-content: center; justify-content: center; font-size: 94px; font-weight: bold; letter-spacing: -7px; line-height: 1.1; }
+.retrato small { display: block; width: 100%; text-align: center; font-size: 11px; letter-spacing: 2px; margin-top: 18px; }
+.dos-columnas, .rejilla { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.tarjeta { background: #fff; border: 1px solid #e0e5eb; border-radius: 12px; padding: 24px; }
+.tarjeta p:last-child { margin-bottom: 0; }
+.dato { font-weight: bold; color: #202936; }
+dl { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 0; }
+dt { color: #536071; } dd { margin: 0; font-weight: bold; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips span { background: #eef2f7; color: #304761; border-radius: 5px; padding: 5px 10px; font-size: 14px; }
+.proyectos { grid-template-columns: repeat(3, 1fr); }
+.proyecto { padding: 0; overflow: hidden; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
+.proyecto:hover { transform: translateY(-3px); box-shadow: 0 7px 20px #24364b12; }
+.miniatura { background: #e8eef6; padding: 20px; min-height: 150px; display: flex; flex-direction: column; justify-content: space-between; }
+.miniatura span { color: #285a9e; font-size: 12px; font-weight: bold; }
+.miniatura strong { font-size: 22px; line-height: 1.15; }
+.miniatura small { color: #445a73; }
+.proyecto:nth-child(even) .miniatura { background: #e9eee9; }
+.detalle { padding: 20px; display: flex; flex-direction: column; flex: 1; }
+.detalle .enlace { margin-top: auto; }
+.gustos { grid-template-columns: repeat(4, 1fr); }
+.simbolo { display: block; font-size: 30px; color: #285a9e; margin-bottom: 12px; font-weight: bold; }
+.contacto { text-align: center; }
+.pie { display: flex; justify-content: space-between; gap: 15px; padding: 25px 0; font-size: 13px; }
+@media (max-width: 800px) { .proyectos, .gustos { grid-template-columns: repeat(2, 1fr); } .portada { gap: 25px; } }
+@media (max-width: 560px) { .navegacion { align-items: flex-start; flex-direction: column; } nav ul { gap: 12px; } .portada, .dos-columnas, .rejilla { grid-template-columns: 1fr; } .portada { padding: 40px 0; } section { padding: 36px 0; } .retrato { min-height: 180px; font-size: 72px; } .pie { flex-direction: column; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .proyecto { transition: none; } }
